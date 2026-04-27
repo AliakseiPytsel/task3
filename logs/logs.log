@@ -1,0 +1,35 @@
+23:23:55.089 [main] INFO  com.pytsel.task.Main - === Application started ===
+23:23:55.098 [main] INFO  com.pytsel.task.reader.impl.CustomFileReaderImpl - File read successfully. Lines: 5
+23:23:55.099 [main] INFO  com.pytsel.task.entity.Storage - Storage initialized with capacity: 10
+23:23:55.099 [main] INFO  com.pytsel.task.factory.UserFactory - User-1 created with action: UPLOAD
+23:23:55.100 [main] INFO  com.pytsel.task.factory.UserFactory - User-2 created with action: DOWNLOAD
+23:23:55.100 [main] INFO  com.pytsel.task.factory.UserFactory - User-3 created with action: UPLOAD
+23:23:55.100 [main] INFO  com.pytsel.task.factory.UserFactory - User-4 created with action: DOWNLOAD
+23:23:55.100 [main] INFO  com.pytsel.task.factory.UserFactory - User-5 created with action: UPLOAD
+23:23:55.100 [main] INFO  com.pytsel.task.Main - Total users loaded: 5
+23:23:55.101 [pool-2-thread-1] INFO  com.pytsel.task.entity.User - User-1 [pool-2-thread-1] started
+23:23:55.101 [pool-2-thread-3] INFO  com.pytsel.task.entity.User - User-3 [pool-2-thread-3] started
+23:23:55.101 [pool-2-thread-2] INFO  com.pytsel.task.entity.User - User-2 [pool-2-thread-2] started
+23:23:55.101 [pool-2-thread-4] INFO  com.pytsel.task.entity.User - User-4 [pool-2-thread-4] started
+23:23:55.101 [pool-2-thread-1] INFO  com.pytsel.task.entity.Server - [pool-2-thread-1] Channel occupied for UPLOAD
+23:23:55.101 [pool-2-thread-5] INFO  com.pytsel.task.entity.User - User-5 [pool-2-thread-5] started
+23:23:55.604 [pool-2-thread-1] INFO  com.pytsel.task.entity.Storage - File uploaded. Used: 1/10
+23:23:55.604 [pool-2-thread-3] INFO  com.pytsel.task.entity.Server - [pool-2-thread-3] Channel occupied for UPLOAD
+23:23:55.610 [pool-2-thread-1] INFO  com.pytsel.task.entity.User - User-1 [pool-2-thread-1] finished: User-1 completed successfully
+23:23:55.611 [main] INFO  com.pytsel.task.Main - Result: User-1 completed successfully
+23:23:56.107 [pool-2-thread-3] INFO  com.pytsel.task.entity.Storage - File uploaded. Used: 2/10
+23:23:56.107 [pool-2-thread-4] INFO  com.pytsel.task.entity.Server - [pool-2-thread-4] Channel occupied for DOWNLOAD
+23:23:56.107 [pool-2-thread-3] INFO  com.pytsel.task.entity.User - User-3 [pool-2-thread-3] finished: User-3 completed successfully
+23:23:56.613 [pool-2-thread-4] INFO  com.pytsel.task.entity.Storage - File downloaded. Used: 1/10
+23:23:56.615 [pool-2-thread-2] INFO  com.pytsel.task.entity.Server - [pool-2-thread-2] Channel occupied for DOWNLOAD
+23:23:56.615 [pool-2-thread-4] INFO  com.pytsel.task.entity.User - User-4 [pool-2-thread-4] finished: User-4 completed successfully
+23:23:57.120 [pool-2-thread-2] INFO  com.pytsel.task.entity.Storage - File downloaded. Used: 0/10
+23:23:57.121 [pool-2-thread-5] INFO  com.pytsel.task.entity.Server - [pool-2-thread-5] Channel occupied for UPLOAD
+23:23:57.121 [pool-2-thread-2] INFO  com.pytsel.task.entity.User - User-2 [pool-2-thread-2] finished: User-2 completed successfully
+23:23:57.122 [main] INFO  com.pytsel.task.Main - Result: User-2 completed successfully
+23:23:57.122 [main] INFO  com.pytsel.task.Main - Result: User-3 completed successfully
+23:23:57.122 [main] INFO  com.pytsel.task.Main - Result: User-4 completed successfully
+23:23:57.627 [pool-2-thread-5] INFO  com.pytsel.task.entity.Storage - File uploaded. Used: 1/10
+23:23:57.628 [pool-2-thread-5] INFO  com.pytsel.task.entity.User - User-5 [pool-2-thread-5] finished: User-5 completed successfully
+23:23:57.628 [main] INFO  com.pytsel.task.Main - Result: User-5 completed successfully
+23:23:57.629 [main] INFO  com.pytsel.task.Main - === Application finished ===
